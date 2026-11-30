@@ -81,10 +81,11 @@ subnet 192.168.68.0 netmask 255.255.252.0 {
 # to which a BOOTP client is connected which has the dynamic-bootp flag
 # set.
 
-#host infra     { hardware ethernet --:--:--:--:--:--:--; fixed-address 192.168.68.4; }
+
 host infra01    { hardware ethernet a4:1f:72:93:ef:4c; fixed-address 192.168.68.5; }
-#host rocky97   { hardware ethernet 08:00:27:6D:4E:8F; fixed-address 192.168.70.102; next-server 192.168.68.6; filename "pxelinux.0"; }
 host katello    { hardware ethernet 08:00:27:6d:ad:7e; fixed-address 192.168.68.6; }
+host proxmox    { hardware ethernet 50:65:f3:41:a9:ac; fixed-address 192.168.68.8; }
+#
 host gamingrigA { hardware ethernet 14:dd:a9:25:84:95; fixed-address 192.168.68.20; }
 host gamingrigB { hardware ethernet 14:dd:a9:25:84:96; fixed-address 192.168.68.21; }
 host pc-alexus  { hardware ethernet 34:13:e8:b6:2a:5b; fixed-address 192.168.68.22; }
@@ -98,6 +99,7 @@ host laptop-macbook-pro { hardware ethernet 2a:3c:c7:79:d0:bd; fixed-address 192
 host dock-dell-office { hardware ethernet cc:96:e5:d2:54:1e; fixed-address 192.168.68.40; }
 #host dock-dell-den-pc { hardware ethernet cc:96:e5:d2:54:1e; fixed-address 192.168.68.41; }
 #host dock-dell-den-pi { hardware ethernet cc:96:e5:d2:54:1e; fixed-address 192.168.68.42; }
+#host rocky97 { hardware ethernet 08:00:27:6D:4E:8F; fixed-address 192.168.70.102; next-server 192.168.68.6; filename "pxelinux.0"; }
 
 # Phones & Watches
 host phone-apple-edson { hardware ethernet f2:43:69:d4:82:3c; fixed-address 192.168.68.51; }
