@@ -25,6 +25,7 @@ xcat_repos:
 
 xcat_packages:
   - xCAT
+  - mod_ssl
 
 # Legacy perl modules xCAT-server requires that Rocky 9 base/appstream lack.
 # perl-IO-Tty also provides IO::Pty, which xCAT-server requires directly.

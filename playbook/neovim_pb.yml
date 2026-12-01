@@ -1,6 +1,7 @@
 ---
 - hosts:
     gamingrig.edsonmanners.com
+    xps.edsonmanners.com
   become: true
   roles:
     - role: neovim
