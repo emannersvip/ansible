@@ -21,18 +21,18 @@ $TTL 60
 
 carrington          A   149.154.42.54
 ;
-_kerberos-master._tcp.edsonmanners.com.  3600 IN SRV 0 100 88 gamingrig.edsonmanners.com.
-_kerberos-master._udp.edsonmanners.com.  3600 IN SRV 0 100 88 gamingrig.edsonmanners.com.
-_kerberos._tcp.edsonmanners.com.         3600 IN SRV 0 100 88 ipa.edsonmanners.com.
-_kerberos._udp.edsonmanners.com.         3600 IN SRV 0 100 88 ipa.edsonmanners.com.
+_kerberos-master._tcp.edsonmanners.com.  3600 IN SRV 0 100 88 docker.edsonmanners.com.
+_kerberos-master._udp.edsonmanners.com.  3600 IN SRV 0 100 88 docker.edsonmanners.com.
+_kerberos._tcp.edsonmanners.com.         3600 IN SRV 0 100 88 docker.edsonmanners.com.
+_kerberos._udp.edsonmanners.com.         3600 IN SRV 0 100 88 docker.edsonmanners.com.
 _kerberos.edsonmanners.com.              3600 IN TXT "EDSONMANNERS.COM"
-_kerberos.edsonmanners.com.              3600 IN URI 0 100 "krb5srv:m:tcp:ipa.edsonmanners.com."
-_kerberos.edsonmanners.com.              3600 IN URI 0 100 "krb5srv:m:udp:ipa.edsonmanners.com."
-_kpasswd._tcp.edsonmanners.com.          3600 IN SRV 0 100 464 ipa.edsonmanners.com.
-_kpasswd._udp.edsonmanners.com.          3600 IN SRV 0 100 464 ipa.edsonmanners.com.
-_kpasswd.edsonmanners.com.               3600 IN URI 0 100 "krb5srv:m:tcp:ipa.edsonmanners.com."
-_kpasswd.edsonmanners.com.               3600 IN URI 0 100 "krb5srv:m:udp:ipa.edsonmanners.com."
-_ldap._tcp.edsonmanners.com.             3600 IN SRV 0 100 389 ipa.edsonmanners.com.
+_kerberos.edsonmanners.com.              3600 IN URI 0 100 "krb5srv:m:tcp:docker.edsonmanners.com."
+_kerberos.edsonmanners.com.              3600 IN URI 0 100 "krb5srv:m:udp:docker.edsonmanners.com."
+_kpasswd._tcp.edsonmanners.com.          3600 IN SRV 0 100 464 docker.edsonmanners.com.
+_kpasswd._udp.edsonmanners.com.          3600 IN SRV 0 100 464 docker.edsonmanners.com.
+_kpasswd.edsonmanners.com.               3600 IN URI 0 100 "krb5srv:m:tcp:docker.edsonmanners.com."
+_kpasswd.edsonmanners.com.               3600 IN URI 0 100 "krb5srv:m:udp:docker.edsonmanners.com."
+_ldap._tcp.edsonmanners.com.             3600 IN SRV 0 100 389 docker.edsonmanners.com.
 ipa-ca.edsonmanners.com.                 3600 IN A 192.168.68.21
 ;
 alertmanager		CNAME	pi-compute5-a
