@@ -7,7 +7,7 @@
 $TTL 60
 ;
 @   IN  SOA ns1.edsonmanners.com. hostmaster.edsonmanners.com. (
-2026113000  ;serial 
+2026120100  ;serial 
 14400       ;refresh
 3600        ;retry
 604800      ;expire
@@ -21,8 +21,8 @@ $TTL 60
 
 carrington          A   149.154.42.54
 ;
-_kerberos-master._tcp.edsonmanners.com.  3600 IN SRV 0 100 88 ipa.edsonmanners.com.
-_kerberos-master._udp.edsonmanners.com.  3600 IN SRV 0 100 88 ipa.edsonmanners.com.
+_kerberos-master._tcp.edsonmanners.com.  3600 IN SRV 0 100 88 gamingrig.edsonmanners.com.
+_kerberos-master._udp.edsonmanners.com.  3600 IN SRV 0 100 88 gamingrig.edsonmanners.com.
 _kerberos._tcp.edsonmanners.com.         3600 IN SRV 0 100 88 ipa.edsonmanners.com.
 _kerberos._udp.edsonmanners.com.         3600 IN SRV 0 100 88 ipa.edsonmanners.com.
 _kerberos.edsonmanners.com.              3600 IN TXT "EDSONMANNERS.COM"
@@ -54,7 +54,9 @@ dns1            A       192.168.68.5
 homeassistant   A       192.168.69.60
 infra01         A       192.168.68.5
 katello         A       192.168.68.6
-xcat2		A       192.168.68.7
+xcat2           A       192.168.68.7
+proxmox         A       192.168.68.8
+docker          A       192.168.68.9
 www             CNAME   katello.edsonmanners.com.
 ;
 gw              A       192.168.68.1
