@@ -46,8 +46,9 @@ pi-robot-2.edsonmanners.com mediamtx_arch=arm64 mediamtx_vers=1.19.2
 pi-robot-3.edsonmanners.com
 pi-robot-5.edsonmanners.com
 
-[vm_compute]
+[slurm]
 pi-robot-4.edsonmanners.com
+gamingrig.edsonmanners.com
 tp-compute-1.edsonmanners.com
 tp-compute-2.edsonmanners.com
 tp-compute-3.edsonmanners.com
